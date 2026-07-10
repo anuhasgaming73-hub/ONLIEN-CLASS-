@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>3D E-Time Table Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- Background -->
+
+<div class="background">
+
+<div class="blur blur1"></div>
+<div class="blur blur2"></div>
+<div class="blur blur3"></div>
+
+<div class="particles"></div>
+
+</div>
+
+<!-- Main Container -->
+
+<div class="container">
+
+<header>
+
+<h1>
+📚 My Online Class Dashboard
+</h1>
+
+<p>
+3D Animated E-Time Table
+</p>
+
+<div id="clock"></div>
+
+<div id="date"></div>
+
+</header>
+
+<!-- Search -->
+
+<div class="searchBox">
+
+<input
+type="text"
+id="search"
+placeholder="Search Subject...">
+
+</div>
+
+<!-- Timetable -->
+
+<div class="table">
+
+<!-- Friday -->
+
+<div class="card"  onclick="openzoom('Sinhala')">
+     
+
+<h2>MONDAY</h2>
+
+<span class="time">
+08:00 AM - 10:00 AM
+</span>
+
+<h3>Sinhala</h3>
+
+</div>
+
+<!-- Tuesday -->
+
+<div class="card"  onclick="openzoom('English')">
+
+<h2>Tuesday</h2>
+
+<span class="time">
+03:00 PM - 05:00 PM
+</span>
+
+<h3>English</h3>
+
+</div>
+
+<div class="card"  onclick="openzoom('ICT')">
+
+<h2>Tuesday</h2>
+
+<span class="time">
+05:00 PM - 07:00 PM
+</span>
+
+<h3>ICT</h3>
+
+</div>
+
+<!-- Wednesday -->
+
+<div class="card"  onclick="openzoom('English 7 Box')">
+
+<h2>Wednesday</h2>
+
+<span class="time">
+07:00 PM - 09:00 PM
+</span>
+
+<h3>English in 7 Box</h3>
+
+</div>
+
+<!-- Thursday -->
+
+<div class="card" onclick="openzoom('English')">
+
+<h2>Thursday</h2>
+
+<span class="time">
+05:00 PM - 07:00 PM
+</span>
+
+<h3>English</h3>
+
+</div>
+
+<div class="card"  onclick="openzoom('Science')">
+
+<h2>Thursday</h2>
+
+<span class="time">
+08:00 PM - 10:00 PM
+</span>
+
+<h3>Science</h3>
+
+</div>
+
+<!-- Saturday -->
+
+<div class="card"  onclick="openzoom('Science')">
+
+<h2>Saturday</h2>
+
+<span class="time">
+01:00 PM - 03:00 PM
+</span>
+
+<h3>Science</h3>
+
+</div>
+
+<div class="card" onclick="openzoom('History')">
+
+<h2>Saturday</h2>
+
+<span class="time">
+08:00 PM - 10:00 PM
+</span>
+
+<h3>History</h3>
+
+</div>
+
+<!-- Sunday -->
+
+<div class="card"  onclick="openzoom('Maths')">
+
+<h2>Sunday</h2>
+
+<span class="time">
+05:00 PM - 07:00 PM
+</span>
+
+<h3>Maths</h3>
+
+</div>
+
+<div class="card"  onclick="openzoom('English 7 box ')">
+
+<h2>Sunday</h2>
+
+<span class="time">
+07:00 PM - 09:00 PM
+</span>
+
+<h3>English in 7 Box</h3>
+
+</div>
+
+</div>
+
+<!-- Today's Class -->
+
+<div class="todayCard">
+
+<h2>
+🎯 Today's Class
+</h2>
+
+<p id="todayClass">
+
+No Class
+
+</p>
+
+</div>
+
+<!-- Countdown -->
+
+<div class="countdownCard">
+
+<h2>
+
+⏳ Next Class
+
+</h2>
+
+<p id="countdown">
+
+Loading...
+
+</p>
+
+</div>
+
+<!-- Notification -->
+
+<div id="notification">
+
+🔔 Class Started!
+
+</div>
+
+</div>
+
+<!-- Audio -->
+
+<audio id="alarm">
+
+<source src="audio/adio.mp3" type="audio/mpeg">
+
+</audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
