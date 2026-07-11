@@ -63,146 +63,131 @@ placeholder="Search Subject...">
 
 <!-- Timetable -->
 
-<div class="table">
-
-<!-- Friday -->
-
-<div class="card"  onclick="openzoom('Sinhala')">
-     
-
-<h2>MONDAY</h2>
-
-<span class="time">
-08:00 AM - 10:00 AM
-</span>
-
-<h3>Sinhala</h3>
-
+<!-- Sinhala -->
+<div class="card" onclick="openSinhalaClass()">
+    <h2>MONDAY</h2>
+    <span class="time">08:00 PM - 10:00 PM</span>
+    <h3>Sinhala</h3>
 </div>
 
 <!-- Tuesday -->
-
-<div class="card"  onclick="openzoom('English')">
-
-<h2>Tuesday</h2>
-
-<span class="time">
-03:00 PM - 05:00 PM
-</span>
-
-<h3>English</h3>
-
+<div class="card" onclick="openEnglishClass()">
+    <h2>Tuesday</h2>
+    <span class="time">03:00 PM - 05:00 PM</span>
+    <h3>English</h3>
 </div>
 
-<div class="card"  onclick="openzoom('ICT')">
 
-<h2>Tuesday</h2>
-
-<span class="time">
-05:00 PM - 07:00 PM
-</span>
-
-<h3>ICT</h3>
-
-</div>
 
 <!-- Wednesday -->
 
-<div class="card"  onclick="openzoom('English 7 Box')">
-
-<h2>Wednesday</h2>
-
-<span class="time">
-07:00 PM - 09:00 PM
-</span>
-
-<h3>English in 7 Box</h3>
-
+<div class="card" onclick="openEnglish7Box()">
+    <h2>Wednesday</h2>
+    <span class="time">07:00 PM - 09:00 PM</span>
+    <h3>English in 7 Box</h3>
 </div>
 
 <!-- Thursday -->
 
-<div class="card" onclick="openzoom('English')">
-
-<h2>Thursday</h2>
-
-<span class="time">
-05:00 PM - 07:00 PM
-</span>
-
-<h3>English</h3>
-
+<div class="card" onclick="openEnglishClass()">
+    <h2>Thursday</h2>
+    <span class="time">03:00 PM - 05:00 PM</span>
+    <h3>English</h3>
 </div>
 
-<div class="card"  onclick="openzoom('Science')">
-
-<h2>Thursday</h2>
-
-<span class="time">
-08:00 PM - 10:00 PM
-</span>
-
-<h3>Science</h3>
-
+<!-- Science -->
+<div class="card" onclick="openScienceClass()">
+    <h2>Thursday</h2>
+    <span class="time">08:00 PM - 10:00 PM</span>
+    <h3>Science</h3>
 </div>
-
 <!-- Saturday -->
 
-<div class="card"  onclick="openzoom('Science')">
-
-<h2>Saturday</h2>
-
-<span class="time">
-01:00 PM - 03:00 PM
-</span>
-
-<h3>Science</h3>
-
+<div class="card" onclick="openScienceClass()">
+    <h2>Saturday</h2>
+    <span class="time">01:00 PM - 03:00 PM</span>
+    <h3>Science</h3>
 </div>
 
-<div class="card" onclick="openzoom('History')">
-
-<h2>Saturday</h2>
-
-<span class="time">
-08:00 PM - 10:00 PM
-</span>
-
-<h3>History</h3>
-
+<!-- History -->
+<div class="card" onclick="openHistoryClass()">
+    <h2>Saturday</h2>
+    <span class="time">08:00 PM - 10:00 PM</span>
+    <h3>History</h3>
 </div>
 
 <!-- Sunday -->
 
-<div class="card"  onclick="openzoom('Maths')">
-
-<h2>Sunday</h2>
-
-<span class="time">
-05:00 PM - 07:00 PM
-</span>
-
-<h3>Maths</h3>
-
+<div class="card" onclick="openMathsClass()">
+    <h2>Sunday</h2>
+    <span class="time">05:00 PM - 07:00 PM</span>
+    <h3>Maths</h3>
 </div>
 
-<div class="card"  onclick="openzoom('English 7 box ')">
 
-<h2>Sunday</h2>
-
-<span class="time">
-07:00 PM - 09:00 PM
-</span>
-
-<h3>English in 7 Box</h3>
-
+<div class="card" onclick="openEnglish7Box()">
+    <h2>Sunday</h2>
+    <span class="time">07:00 PM - 09:00 PM</span>
+    <h3>English in 7 Box</h3>
 </div>
-
 </div>
 
 <!-- Today's Class -->
 
 <div class="todayCard">
+
+<h2>
+🎯 Today's Class
+</h2>
+
+<p id="todayClass">
+
+No Class
+
+</p>
+
+</div>
+
+<!-- Countdown -->
+
+<div class="countdownCard">
+
+<h2>
+
+⏳ Next Class
+
+</h2>
+
+<p id="countdown">
+
+Loading...
+
+</p>
+
+</div>
+
+<!-- Notification -->
+
+<div id="notification">
+
+🔔 Class Started!
+
+</div>
+
+</div>
+
+<!-- Audio -->
+
+<audio id="alarm">
+
+<source src="audio/adio.mp3" type="audio/mpeg">
+
+</audio>
+
+<script src="script.js"></script>
+
+</body>
+</html><div class="todayCard">
 
 <h2>
 🎯 Today's Class
