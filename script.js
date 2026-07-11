@@ -307,26 +307,46 @@ notification.classList.remove("show");
 
 },1500);
 
-function openZoom(subject){
 
-    const zoomLinks = {
 
-        sinhala: "https://zoom.us/signin#/login",
 
-        english: "https://zoom.us/signin#/login",
 
-        ict: "https://zoom.us/j/3333333333?pwd=CCCC",
+function openMathsClass() {
+    window.open("https://share.google/KOjpSnpfVzju97hJR", "_blank");
+}
 
-        science: "https://zoom.us/j/4444444444?pwd=DDDD",
 
-        history: "https://zoom.us/j/5555555555?pwd=EEEE",
 
-        maths: "https://zoom.us/j/6666666666?pwd=FFFF"
 
-    };
+function openEnglish7Box() {
+    window.open("https://share.google/2j1XxklZUNE2SxEZ6", "_blank");
+}
 
-    if(zoomLinks[subject]){
-        window.open(zoomLinks[subject], "_blank");
-    }
 
+
+function openEnglishClass() {
+    window.open(
+        "https://chat.whatsapp.com/IUxMnUZgjdTI2GI7Oqjz3M?s=cl&p=a&ilr=1",
+        "_blank"
+    );
+}
+
+
+
+
+
+
+
+const zoomURL = "https://us05web.zoom.us/myhome";
+
+function openSinhalaClass() {
+    window.open(zoomURL, "_blank");
+}
+
+function openScienceClass() {
+    window.open(zoomURL, "_blank");
+}
+
+function openHistoryClass() {
+    window.open(zoomURL, "_blank");
 }
